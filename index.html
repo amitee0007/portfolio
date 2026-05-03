@@ -1,418 +1,708 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amit Tripathi - Senior Geospatial & 3D Engineer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">Amit Tripathi</div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#videos" class="nav-link">Videos</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amit Tripathi — Senior Geospatial & 3D Engineer</title>
+    <meta
+      name="description"
+      content="Senior Geospatial & 3D Engineer. CesiumJS, Three.js, WebGL, GIS platforms. Delhi, India."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="ww.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="nav-brand">Amit Tripathi</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#videos" class="nav-link">Videos</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
     </nav>
 
-    <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="profile-image-container">
-                <img src="ww.jpg" alt="Amit Tripathi" class="profile-image">
-            </div>
-            <h1>Amit Tripathi</h1>
-            <p>Senior Geospatial & 3D Engineer | CesiumJS • Three.js • WebGL Expert<br/>7+ Years Building Scalable GIS & 3D Visualization Platforms</p>
-            <div class="cta-buttons">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-            </div>
+      <div id="hero-canvas" class="hero-canvas" aria-hidden="true"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <div class="profile-image-container reveal">
+          <img
+            src="ww.jpg"
+            alt="Amit Tripathi"
+            class="profile-image"
+            width="180"
+            height="180"
+            fetchpriority="high"
+
+
+
+            decoding="async"
+          />
         </div>
+        <p class="hero-kicker reveal">Senior Geospatial &amp; 3D Engineer</p>
+        <h1 class="hero-title reveal">Amit Tripathi</h1>
+        <p class="hero-tagline reveal">
+          CesiumJS · Three.js · WebGL — 7+ years building scalable GIS &amp; 3D
+          visualization platforms
+        </p>
+        <div class="cta-buttons reveal">
+          <a href="#projects" class="btn btn-primary">View work</a>
+          <a href="#contact" class="btn btn-secondary">Get in touch</a>
+        </div>
+        <p class="hero-hint reveal">
+          <i class="fas fa-hand-pointer"></i> Hover the 3D shapes; click for a
+          pulse
+        </p>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>
-                    I'm a Senior Geospatial & 3D Engineer with 7+ years building scalable WebGL-based GIS platforms. 
-                    Specialized in CesiumJS, Three.js, point cloud processing, and performance-optimized 3D visualization 
-                    for enterprise and government clients. Experienced working with distributed teams and delivering 
-                    production-grade spatial analytics systems.
-                </p>
-                <p>
-                    📍 Delhi, India | 📞 +91 7982023844 | 📧 amitee0007@gmail.com
-                </p>
-            </div>
+    <section id="about" class="about section-panel">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-content reveal-section">
+          <p>
+            I'm a Senior Geospatial &amp; 3D Engineer with 7+ years building
+            scalable WebGL-based GIS platforms. Specialized in CesiumJS,
+            Three.js, point cloud processing, and performance-optimized 3D
+            visualization for enterprise and government clients. Experienced
+            with distributed teams and production-grade spatial analytics.
+          </p>
+          <p class="about-meta">
+            <span><i class="fas fa-location-dot"></i> Delhi, India</span>
+            <span
+              ><i class="fas fa-phone"></i>
+              <a href="tel:+917982023844">+91 7982023844</a></span
+            >
+            <span
+              ><i class="fas fa-envelope"></i>
+              <a href="mailto:amitee0007@gmail.com"
+                >amitee0007@gmail.com</a
+              ></span
+            >
+          </p>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2>Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Geospatial Technologies</h3>
-                    <ul>
-                        <li>CesiumJS</li>
-                        <li>Leaflet</li>
-                        <li>Mapbox GL JS</li>
-                        <li>Google Maps API</li>
-                        <li>ArcGIS Desktop</li>
-                        <li>QGIS</li>
-                        <li>GeoServer</li>
-                        <li>Turf.js</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>3D Graphics & Visualization</h3>
-                    <ul>
-                        <li>Three.js</li>
-                        <li>OpenGL</li>
-                        <li>WebGL</li>
-                        <li>A-Frame</li>
-                        <li>WebXR</li>
-                        <li>Paper.js</li>
-                        <li>Deck.gl</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Point Cloud & Spatial</h3>
-                    <ul>
-                        <li>LAS/LAZ Processing</li>
-                        <li>3D Tiling</li>
-                        <li>Terrain Modeling</li>
-                        <li>Cut & Fill Analysis</li>
-                        <li>Surface Analysis</li>
-                        <li>Spatial Queries</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Web Development</h3>
-                    <ul>
-                        <li>React.js</li>
-                        <li>Angular 7+</li>
-                        <li>Node.js</li>
-                        <li>Express.js</li>
-                        <li>TypeScript</li>
-                        <li>Socket.IO</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Programming Languages</h3>
-                    <ul>
-                        <li>TypeScript</li>
-                        <li>JavaScript (ES5/ES6)</li>
-                        <li>C++</li>
-                        <li>Python</li>
-                        <li>REST APIs</li>
-                        <li>OAuth 2.0</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Cloud & DevOps</h3>
-                    <ul>
-                        <li>AWS (EC2, S3)</li>
-                        <li>DigitalOcean</li>
-                        <li>Docker</li>
-                        <li>NGINX</li>
-                        <li>Git</li>
-                        <li>MySQL & MongoDB</li>
-                    </ul>
-                </div>
-            </div>
+    <section id="skills" class="skills section-panel">
+      <div class="container">
+        <h2 class="section-title">Technical skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category reveal-section">
+            <h3>Geospatial</h3>
+            <ul>
+              <li>CesiumJS</li>
+              <li>Leaflet</li>
+              <li>Mapbox GL JS</li>
+              <li>Google Maps API</li>
+              <li>ArcGIS Desktop</li>
+              <li>QGIS</li>
+              <li>GeoServer</li>
+              <li>Turf.js</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal-section">
+            <h3>3D &amp; visualization</h3>
+            <ul>
+              <li>Three.js</li>
+              <li>OpenGL</li>
+              <li>WebGL</li>
+              <li>A-Frame</li>
+              <li>WebXR</li>
+              <li>Paper.js</li>
+              <li>Deck.gl</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal-section">
+            <h3>Point cloud &amp; spatial</h3>
+            <ul>
+              <li>LAS/LAZ processing</li>
+              <li>3D tiling</li>
+              <li>Terrain modeling</li>
+              <li>Cut &amp; fill analysis</li>
+              <li>Surface analysis</li>
+              <li>Spatial queries</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal-section">
+            <h3>Web development</h3>
+            <ul>
+              <li>React.js</li>
+              <li>Angular 7+</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>TypeScript</li>
+              <li>Socket.IO</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal-section">
+            <h3>Languages</h3>
+            <ul>
+              <li>TypeScript</li>
+              <li>JavaScript (ES5/ES6)</li>
+              <li>C++</li>
+              <li>Python</li>
+              <li>REST APIs</li>
+              <li>OAuth 2.0</li>
+            </ul>
+          </div>
+          <div class="skill-category reveal-section">
+            <h3>Cloud &amp; DevOps</h3>
+            <ul>
+              <li>AWS (EC2, S3)</li>
+              <li>DigitalOcean</li>
+              <li>Docker</li>
+              <li>NGINX</li>
+              <li>Git</li>
+              <li>MySQL &amp; MongoDB</li>
+            </ul>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <h3>Visual Link Productivity – Caterpillar</h3>
-                    <p>3D GIS dashboard for real-time site monitoring. Implemented dynamic rendering of 3D terrain models from GeoTIFF data. Team Size: 12</p>
-                    <div class="project-tags">
-                        <span>TypeScript</span>
-                        <span>CesiumJS</span>
-                        <span>GeoTIFF</span>
-                        <span>Leaflet</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-cube"></i>
-                    </div>
-                    <h3>File Manager – CCT</h3>
-                    <p>3D/2D data viewer for engineering and point cloud models. Led development of Paper.js-based 2D viewer and point cloud processing tools. Team Size: 10</p>
-                    <div class="project-tags">
-                        <span>C++</span>
-                        <span>React</span>
-                        <span>Three.js</span>
-                        <span>Docker</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Heli 3D – Heliware</h3>
-                    <p>MEAN stack platform for 3D model and point cloud analysis. Led development of 3D tiling, volumetric profiling, and cross-section analysis tools. Team Size: 5</p>
-                    <div class="project-tags">
-                        <span>Node.js</span>
-                        <span>Angular</span>
-                        <span>Three.js</span>
-                        <span>MongoDB</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <h3>Heli AI – Heliware</h3>
-                    <p>Collaborative geospatial analytics app with AI-driven insights. Delivered map clustering, heatmaps, SQL filtering, and secure sharing. Team Size: 9</p>
-                    <div class="project-tags">
-                        <span>MapboxGL</span>
-                        <span>Deck.gl</span>
-                        <span>AWS</span>
-                        <span>Node.js</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-layer-group"></i>
-                    </div>
-                    <h3>Dharastra – DRDO</h3>
-                    <p>Air-gapped GIS system for defense terrain. Led 3D module development for DEM, raster/vector, and line-of-sight visualization. Secured project win.</p>
-                    <div class="project-tags">
-                        <span>GeoServer</span>
-                        <span>OpenLayers</span>
-                        <span>Mapbox</span>
-                        <span>Security</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-object-group"></i>
-                    </div>
-                    <h3>Nimbus-GL – CCT</h3>
-                    <p>OBJ viewer and converter for web-based 3D rendering. Designed OBJ parser and tiling logic with multi-texture support. Team Size: 2</p>
-                    <div class="project-tags">
-                        <span>C++</span>
-                        <span>OpenGL</span>
-                        <span>Node.js</span>
-                    </div>
-                </div>
+    <section id="projects" class="projects section-panel">
+      <div class="container">
+        <h2 class="section-title">Featured projects</h2>
+        <div class="projects-grid">
+          <article class="project-card reveal-section tilt-card">
+            <div class="project-image"><i class="fas fa-briefcase"></i></div>
+            <div class="project-body">
+              <h3>Visual Link Productivity — Caterpillar</h3>
+              <p>
+                3D GIS dashboard for real-time site monitoring. Dynamic
+                rendering of 3D terrain from GeoTIFF. Team: 12.
+              </p>
+              <div class="project-tags">
+                <span>TypeScript</span><span>CesiumJS</span><span>GeoTIFF</span
+                ><span>Leaflet</span>
+              </div>
             </div>
+          </article>
+          <article class="project-card reveal-section tilt-card">
+            <div class="project-image"><i class="fas fa-cube"></i></div>
+            <div class="project-body">
+              <h3>File Manager — CCT</h3>
+              <p>
+                3D/2D viewer for engineering and point cloud models. Paper.js 2D
+                viewer and point cloud tooling. Team: 10.
+              </p>
+              <div class="project-tags">
+                <span>C++</span><span>React</span><span>Three.js</span
+                ><span>Docker</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal-section tilt-card">
+            <div class="project-image"><i class="fas fa-database"></i></div>
+            <div class="project-body">
+              <h3>Heli 3D — Heliware</h3>
+              <p>
+                MEAN stack platform for 3D model and point cloud analysis.
+                Tiling, volumetric profiling, cross-sections. Team: 5.
+              </p>
+              <div class="project-tags">
+                <span>Node.js</span><span>Angular</span><span>Three.js</span
+                ><span>MongoDB</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal-section tilt-card">
+            <div class="project-image"><i class="fas fa-globe"></i></div>
+            <div class="project-body">
+              <h3>Heli AI — Heliware</h3>
+              <p>
+                Collaborative geospatial analytics with AI-driven insights.
+                Clustering, heatmaps, SQL filtering, secure sharing. Team: 9.
+              </p>
+              <div class="project-tags">
+                <span>MapboxGL</span><span>Deck.gl</span><span>AWS</span
+                ><span>Node.js</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal-section tilt-card">
+            <div class="project-image"><i class="fas fa-layer-group"></i></div>
+            <div class="project-body">
+              <h3>Dharastra — DRDO</h3>
+              <p>
+                Air-gapped GIS for defense terrain. Led 3D module for DEM,
+                raster/vector, and line-of-sight. Secured project win.
+              </p>
+              <div class="project-tags">
+                <span>GeoServer</span><span>OpenLayers</span><span>Mapbox</span
+                ><span>Security</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal-section tilt-card">
+            <div class="project-image"><i class="fas fa-object-group"></i></div>
+            <div class="project-body">
+              <h3>Nimbus-GL — CCT</h3>
+              <p>
+                OBJ viewer and converter for web 3D. Parser and tiling with
+                multi-texture support. Team: 2.
+              </p>
+              <div class="project-tags">
+                <span>C++</span><span>OpenGL</span><span>Node.js</span>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Videos Section -->
-    <section id="videos" class="videos">
-        <div class="container">
-            <h2>Video Tutorials & Demonstrations</h2>
-            <p class="section-subtitle">Watch my GIS and 3D modeling tutorials on YouTube</p>
-            
-            <!-- GIS Videos Subsection -->
-            <div class="videos-subsection">
-                <h3 class="subsection-title"><i class="fas fa-map"></i> GIS Development Tutorials</h3>
-                <div class="videos-grid">
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/hHbL0-3ujjs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>GIS & 3D Development Tutorial</h3>
-                            <p>Comprehensive tutorial on GIS and 3D modeling techniques</p>
-                            <a href="https://www.youtube.com/watch?v=hHbL0-3ujjs" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/x6UcMcAWNMo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>Advanced GIS Analysis Techniques</h3>
-                            <p>Learn advanced spatial analysis and GIS workflow optimization</p>
-                            <a href="https://www.youtube.com/watch?v=x6UcMcAWNMo" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/-VQ4wheGruI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>Geospatial Data Processing</h3>
-                            <p>Complete guide to processing and analyzing geospatial datasets</p>
-                            <a href="https://www.youtube.com/watch?v=-VQ4wheGruI" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/mzAH8JdJA98" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>GIS Spatial Analysis Deep Dive</h3>
-                            <p>In-depth exploration of spatial analysis methods and best practices</p>
-                            <a href="https://www.youtube.com/watch?v=mzAH8JdJA98" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/ZmrluO65DF8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>Real-World GIS Applications</h3>
-                            <p>Practical GIS applications and case studies from industry projects</p>
-                            <a href="https://www.youtube.com/watch?v=ZmrluO65DF8" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/6yuQfsmM8Us" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>3D Visualization & Modeling</h3>
-                            <p>Master 3D visualization techniques and model creation</p>
-                            <a href="https://www.youtube.com/watch?v=6yuQfsmM8Us" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section id="videos" class="videos section-panel">
+      <div class="container">
+        <h2 class="section-title">Videos</h2>
+        <p class="section-subtitle">GIS and 3D tutorials on YouTube</p>
 
-            <!-- WebGL & ThreeJS Development Subsection -->
-            <div class="videos-subsection">
-                <h3 class="subsection-title"><i class="fas fa-cube"></i> WebGL & ThreeJS Development</h3>
-                <div class="videos-grid">
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/E8qIH9cZ7pw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>WebGL Fundamentals</h3>
-                            <p>Learn the basics of WebGL for interactive 3D graphics on the web</p>
-                            <a href="https://www.youtube.com/watch?v=E8qIH9cZ7pw" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/LtZe8uamSGo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>ThreeJS Advanced Techniques</h3>
-                            <p>Master advanced 3D rendering with ThreeJS library</p>
-                            <a href="https://www.youtube.com/watch?v=LtZe8uamSGo" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/_bkS52PXCFo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>3D Geospatial Visualization with WebGL</h3>
-                            <p>Build interactive 3D geospatial visualizations using WebGL and geospatial data</p>
-                            <a href="https://www.youtube.com/watch?v=_bkS52PXCFo" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-wrapper">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/HyMpopY-MIc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="video-info">
-                            <h3>Real-Time 3D Rendering Optimization</h3>
-                            <p>Performance optimization techniques for real-time 3D web applications</p>
-                            <a href="https://www.youtube.com/watch?v=HyMpopY-MIc" target="_blank" class="video-link">Watch on YouTube <i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                </div>
+        <div class="videos-subsection">
+          <h3 class="subsection-title">
+            <i class="fas fa-map"></i> GIS development
+          </h3>
+          <div class="videos-grid">
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/hHbL0-3ujjs"
+                  title="GIS &amp; 3D Development Tutorial"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>GIS &amp; 3D development tutorial</h4>
+                <p>GIS and 3D modeling techniques</p>
+                <a
+                  href="https://www.youtube.com/watch?v=hHbL0-3ujjs"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
             </div>
-
-            <div class="youtube-channel">
-                <p>Explore more content on my YouTube channel</p>
-                <a href="https://www.youtube.com/@amittripathi674" target="_blank" class="btn btn-primary">Visit YouTube Channel <i class="fab fa-youtube"></i></a>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/x6UcMcAWNMo"
+                  title="Advanced GIS Analysis"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>Advanced GIS analysis</h4>
+                <p>Spatial analysis and workflow optimization</p>
+                <a
+                  href="https://www.youtube.com/watch?v=x6UcMcAWNMo"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
             </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/-VQ4wheGruI"
+                  title="Geospatial Data Processing"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>Geospatial data processing</h4>
+                <p>Processing and analyzing geospatial datasets</p>
+                <a
+                  href="https://www.youtube.com/watch?v=-VQ4wheGruI"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/mzAH8JdJA98"
+                  title="GIS Spatial Analysis"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>GIS spatial analysis deep dive</h4>
+                <p>Methods and best practices</p>
+                <a
+                  href="https://www.youtube.com/watch?v=mzAH8JdJA98"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/ZmrluO65DF8"
+                  title="Real-World GIS"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>Real-world GIS applications</h4>
+                <p>Industry case studies</p>
+                <a
+                  href="https://www.youtube.com/watch?v=ZmrluO65DF8"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/6yuQfsmM8Us"
+                  title="3D Visualization"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>3D visualization &amp; modeling</h4>
+                <p>Visualization and model creation</p>
+                <a
+                  href="https://www.youtube.com/watch?v=6yuQfsmM8Us"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
         </div>
+
+        <div class="videos-subsection">
+          <h3 class="subsection-title">
+            <i class="fas fa-cube"></i> WebGL &amp; Three.js
+          </h3>
+          <div class="videos-grid">
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/E8qIH9cZ7pw"
+                  title="WebGL Fundamentals"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>WebGL fundamentals</h4>
+                <p>Interactive 3D graphics on the web</p>
+                <a
+                  href="https://www.youtube.com/watch?v=E8qIH9cZ7pw"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/LtZe8uamSGo"
+                  title="Three.js Advanced"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>Three.js advanced techniques</h4>
+                <p>Advanced 3D rendering</p>
+                <a
+                  href="https://www.youtube.com/watch?v=LtZe8uamSGo"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/_bkS52PXCFo"
+                  title="3D Geospatial WebGL"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>3D geospatial visualization</h4>
+                <p>WebGL with geospatial data</p>
+                <a
+                  href="https://www.youtube.com/watch?v=_bkS52PXCFo"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+            <div class="video-card reveal-section">
+              <div class="video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/HyMpopY-MIc"
+                  title="3D Rendering Optimization"
+                  loading="lazy"
+                  allow="
+                    accelerometer;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h4>Real-time 3D optimization</h4>
+                <p>Performance for web 3D apps</p>
+                <a
+                  href="https://www.youtube.com/watch?v=HyMpopY-MIc"
+                  target="_blank"
+                  rel="noopener"
+                  class="video-link"
+                  >YouTube <i class="fab fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="youtube-channel reveal-section">
+          <p>More on my YouTube channel</p>
+          <a
+            href="https://www.youtube.com/@amittripathi674"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+            >@amittripathi674 <i class="fab fa-youtube"></i
+          ></a>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2>Professional Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Associate Technical Lead</h3>
-                        <p class="timeline-date">Aug 2022 – Present</p>
-                        <p class="timeline-company">nCircle Tech Pvt. Ltd.</p>
-                        <p>Built 3D GIS apps in CesiumJS for real-time raster/vector rendering. Developed custom 3D measurement tools and spatial analysis features. Engineered WebGL-based point cloud viewer with dynamic clipping and filtering. Designed 3D tiling engine for optimized model streaming.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Senior Application Developer</h3>
-                        <p class="timeline-date">Mar 2018 – Jul 2022</p>
-                        <p class="timeline-company">SGR Labs Pvt. Ltd.</p>
-                        <p>Led development of Heliware, a 3D geospatial analytics platform. Created simulations for environmental modeling (flood, solar, line-of-sight analysis). Integrated map APIs and implemented scalable tiling strategies. Published reusable npm packages for 3D rendering. Deployed GIS infrastructure across AWS and DigitalOcean.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Developer (GIS & 3D)</h3>
-                        <p class="timeline-date">2016 – 2018</p>
-                        <p class="timeline-company">Prior Experience</p>
-                        <p>Started career in GIS and 3D development. Built foundation in spatial technologies, WebGL programming, and enterprise GIS systems. Worked on multiple geospatial projects and visualization systems.</p>
-                    </div>
-                </div>
+    <section id="experience" class="experience section-panel">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal-section">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Associate Technical Lead</h3>
+              <p class="timeline-date">Mar 2025 – Present</p>
+              <p class="timeline-company">nCircle Tech Pvt. Ltd.</p>
+              <p>
+                3D GIS apps in CesiumJS with real-time raster/vector rendering.
+                Custom 3D measurement and spatial analysis. WebGL point cloud
+                viewer with clipping/filtering. 3D tiling engine for model
+                streaming.
+              </p>
             </div>
+          </div>
+          <div class="timeline-item reveal-section">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Senior Application Developer</h3>
+              <p class="timeline-date">Aug 2022 – Mar 2025</p>
+              <p class="timeline-company">nCircle Tech Pvt. Ltd.</p>
+              <p>
+                3D GIS apps in CesiumJS with real-time raster/vector rendering.
+                Custom 3D measurement and spatial analysis. WebGL point cloud
+                viewer with clipping/filtering. 3D tiling engine for model
+                streaming.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal-section">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Senior Application Developer (GIS &amp; 3D)</h3>
+              <p class="timeline-date">Mar 2021 – July 2022</p>
+              <p class="timeline-company">Heliware</p>
+              <p>
+                Foundation in spatial tech, WebGL, and enterprise GIS across
+                multiple visualization projects.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal-section">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Application Developer (GIS &amp; 3D)</h3>
+              <p class="timeline-date">Mar 2018 – Mar 2021</p>
+              <p class="timeline-company">Heliware</p>
+              <p>
+                Foundation in spatial tech, WebGL, and enterprise GIS across
+                multiple visualization projects.
+              </p>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p>I'm always interested in hearing about new projects and opportunities.</p>
-            <div class="contact-links">
-                <a href="mailto:amitee0007@gmail.com" class="contact-btn">
-                    <i class="fas fa-envelope"></i> Email
-                </a>
-                <a href="https://github.com/yourprofile" target="_blank" class="contact-btn">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/amit-tripathi-973b6267/" target="_blank" class="contact-btn">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="https://twitter.com/yourprofile" target="_blank" class="contact-btn">
-                    <i class="fab fa-twitter"></i> Twitter
-                </a>
-            </div>
+    <section id="contact" class="contact section-panel">
+      <div class="container">
+        <h2 class="section-title section-title--on-dark">Contact</h2>
+        <p class="contact-lead">
+          Open to collaborations, consulting, and senior engineering roles.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:amitee0007@gmail.com" class="contact-btn"
+            ><i class="fas fa-envelope"></i> Email</a
+          >
+          <a
+            href="https://www.linkedin.com/in/amit-tripathi-973b6267/"
+            target="_blank"
+            rel="noopener"
+            class="contact-btn"
+            ><i class="fab fa-linkedin"></i> LinkedIn</a
+          >
+          <a
+            href="https://www.youtube.com/@amittripathi674"
+            target="_blank"
+            rel="noopener"
+            class="contact-btn"
+            ><i class="fab fa-youtube"></i> YouTube</a
+          >
+          <a
+            href="https://github.com/amittripathi674"
+            target="_blank"
+            rel="noopener"
+            class="contact-btn"
+            ><i class="fab fa-github"></i> GitHub</a
+          >
         </div>
+      </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 3D & GIS Developer. All rights reserved.</p>
-        </div>
+      <div class="container">
+        <p>&copy; 2026 Amit Tripathi. Geospatial &amp; 3D engineering.</p>
+      </div>
     </footer>
 
-    <script src="script.js"></script>
-</body>
+    <script type="module" src="hero-three.js"></script>
+    <script src="script.js" defer></script>
+  </body>
 </html>
